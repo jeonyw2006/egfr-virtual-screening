@@ -1,0 +1,35 @@
+# 파이썬 가상환경 (3개 분리 운영: 메인 / ADMET / REINVENT)
+.venv/
+.venv-admet/
+.venv-reinvent/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 외부 도구 바이너리·사전학습 모델 (README의 설치 절차로 재현)
+tools/
+
+# 대용량 CSV — GitHub 100 MB 제한 초과분은 .gz 로 대신 커밋한다
+# audit.csv(408 MB) 대신 audit.csv.gz(82 MB) 를 커밋한다.
+experiment/audit.csv
+experiment/07_ro5_scaffold/audit.csv
+experiment/07_ro5_scaffold/audit.parquet
+experiment/07_ro5_scaffold/selected.csv
+experiment/07_ro5_scaffold/selected.parquet
+
+# 도킹 중간 산출물 (포즈 파일은 용량이 커 결과 CSV만 커밋)
+experiment/04_docking/poses/
+experiment/04_docking/ligands/
+experiment/04_docking/receptors/*.cif
+*.pdbqt
+*.sdf
+
+# 원본 입력 데이터 (ChEMBL 배포 파일, 저장소 외부에서 받는다)
+data/
+*.zip
+chembl_37_id_smiles.txt
+
+experiment/solubility.csv
+experiment/01_library/library_filtered.parquet
+experiment/02_activity/library_scored.parquet
+

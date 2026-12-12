@@ -1,0 +1,42 @@
+# 메인 환경 (.venv) — 필터링 · 활성 예측 · 도킹 준비 · 그림 · 보고서
+rdkit==2026.9.2
+pandas==3.1.2
+numpy==2.5.2
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+seaborn==0.13.2
+pyarrow==26.0.1
+gemmi==0.7.5
+openbabel-wheel==3.1.1.23
+meeko==0.8.0
+biopython==1.88
+requests==2.34.2
+chembl-webresource-client==0.10.9
+python-docx==1.2.0
+pillow
+psutil
+
+# GPU (CUDA 12.4) — 설치 시 별도 인덱스 필요
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+chemprop==2.3.1
+torch-geometric==2.8.1
+
+# ---------------------------------------------------------------------------
+# ADMET 환경 (.venv-admet) — chemprop 버전 충돌 때문에 분리한다
+#   pip install admet-ai pyarrow
+#   admet-ai==2.0.1
+#   주의: GPU 로 돌리면 Windows 에서 배치마다 CUDA 컨텍스트를 재생성해
+#         CPU 보다 약 15배 느리다. CPU + num_workers=0 로 쓴다.
+#
+# 생성 환경 (.venv-reinvent) — torch 버전이 달라 분리한다
+#   git clone https://github.com/MolecularAI/REINVENT4.git tools/REINVENT4
+#   pip install ./tools/REINVENT4 scipy matplotlib
+#   prior 모델: https://doi.org/10.5281/zenodo.15641296
+#
+# 도킹 — Docker 필요
+#   docker pull gnina/gnina
+# ---------------------------------------------------------------------------

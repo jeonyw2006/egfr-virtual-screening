@@ -1,0 +1,9 @@
+﻿step,stage,input,passed,excluded,exclude_reason,source
+1,ChEMBL 37 전체,2897819,2897819,0,,experiment\07_ro5_scaffold\counts.csv
+2,Lipinski Ro5 위반 ≤ 1 통과,2897819,2501910,395909,invalid_smiles / duplicate_structure / ro5_violations_gt_1,experiment\07_ro5_scaffold\counts.csv
+3,Bemis-Murcko 골격별 대표 (그룹당 최대 3),2501910,1160395,1341515,not_top3_in_scaffold_group,experiment\07_ro5_scaffold\counts.csv
+4,용해도 통과 (예측 logS ≥ -4),1160395,398110,762285,pred_logS_lt_-4,experiment\08_solubility\counts.csv
+5,EGFR 삼중변이 활성 예측 상위 선별,398110,20000,378110,rank_score_below_top20000,experiment\10_unified\counts_activity.csv
+6,ADMET 게이트 통과 (참조 약물로 보정),20000,10206,9794,admet_gate_failed,experiment\10_unified\counts_admet.csv
+7,GNINA 도킹 성공 (6LUD 삼중변이 + 6JXT 야생형),1000,986,14,docking_failed,experiment\10_unified\counts_docking.csv
+8,최종 후보 선정 (컨센서스 + 골격 다양성),986,10,976,not_selected_consensus_or_duplicate_scaffold,experiment\10_unified\counts_final.csv

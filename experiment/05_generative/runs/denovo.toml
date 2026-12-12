@@ -1,0 +1,9 @@
+run_type = "sampling"
+device = "cuda:0"
+
+[parameters]
+model_file = "C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/tools/priors/reinvent_pubchem.prior"
+output_file = "C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/denovo.csv"
+num_smiles = 100
+unique_molecules = true
+randomize_smiles = true

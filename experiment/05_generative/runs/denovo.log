@@ -1,0 +1,40 @@
+
+--- STDERR ---
+11:14:00 <INFO> Started REINVENT 4.9.34 (C) AstraZeneca 2017, 2023 on 2026-12-12
+11:14:00 <INFO> Command line: C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\.venv-reinvent\Lib\site-packages\reinvent\Reinvent.py C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\denovo.toml
+11:14:00 <INFO> Reading run configuration from C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\denovo.toml using format toml
+11:14:00 <INFO> User MOOYAZACHI on host MOOYAHO
+11:14:00 <INFO> Python version 3.11.9
+11:14:00 <INFO> PyTorch version 2.13.0+cu126 git cf30153c4c131c8164ee7798e5022d810682e2cb
+11:14:00 <INFO> PyTorch compiled with CUDA version 12.6
+11:14:00 <INFO> RDKit version 2026.09.3
+11:14:00 <INFO> Platform Windows-10-10.0.26300-SP0
+11:14:00 <INFO> Number of PyTorch CUDA devices 1
+11:14:00 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4070 SUPER
+11:14:00 <INFO> GPU memory: 11069 MiB free, 12281 MiB total
+11:14:00 <INFO> Starting Sampling
+11:14:00 <ERRO> C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\tools\priors\reinvent_pubchem.prior has invalid hash:
+{ 'comments': ['test small batch size', 'TL'],
+  'creation_date': 1741157561.98086,
+  'date_format': 'UNIX epoch',
+  'hash_id': 'cb6c8ae795fefcc07c366041382b353d',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': UUID('4178afaa-e86f-4baf-a5e1-2c324c401e7f'),
+  'model_id_format': 'uuid.uuid4 3.10.16',
+  'origina_data_source': 'PubChem 2024-06-03',
+  'updates': [1741606576.2719467],
+  'version': 1}
+11:14:00 <INFO> Number of network parameters: 5,880,195
+11:14:00 <INFO> Network architecture:
+RNN(
+  (_embedding): Embedding(131, 256)
+  (_rnn): LSTM(256, 512, num_layers=3, batch_first=True)
+  (_linear): Linear(in_features=512, out_features=131, bias=True)
+)
+11:14:00 <INFO> Using generator Reinvent
+11:14:00 <INFO> Writing sampled SMILES to CSV file C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/denovo.csv
+11:14:00 <INFO> Sampling 100 SMILES from model C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/tools/priors/reinvent_pubchem.prior
+11:14:00 <INFO> Sampled SMILES N1[C@]([C@H](C(OCC)=O)[C@@H]2OC(CCCCCC)(CC=C)OC=21)(CCC)c1ccccc1 failed to sanitize.
+11:14:00 <INFO> Removed 1 invalid SMILES
+11:14:00 <INFO> Peak reserved GPU memory usage: 122.000 MiB
+11:14:00 <INFO> Finished REINVENT on 2026-12-12

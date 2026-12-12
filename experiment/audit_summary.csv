@@ -1,0 +1,6 @@
+﻿status,exclude_reason,n,ratio_pct
+excluded,not_top3_in_scaffold_group,1341515,46.294
+selected,,1160395,40.044
+excluded,ro5_violations_gt_1,395729,13.656
+excluded,duplicate_structure,165,0.006
+excluded,invalid_smiles,15,0.001

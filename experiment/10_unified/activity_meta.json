@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost (GPU) transfer: L858R/T790M -> L858R/T790M/C797S",
+  "n_pretrain": 3263,
+  "n_finetune": 512,
+  "n_wt": 7078,
+  "input_n": 398110,
+  "top_n": 20000,
+  "pred_triple_range": [
+    6.496363639831543,
+    9.05479621887207
+  ],
+  "cutoff_rank_score": 6.496363639831543,
+  "elapsed_s": 376.8,
+  "note": "pAct 는 예측값이며 실험 측정값이 아니다."
+}

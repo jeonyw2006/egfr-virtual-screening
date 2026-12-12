@@ -1,0 +1,40 @@
+{
+  "consensus_terms": [
+    {
+      "column": "pred_triple",
+      "weight": 1.0,
+      "label": "삼중변이 예측 pAct"
+    },
+    {
+      "column": "selectivity",
+      "weight": 0.6,
+      "label": "야생형 대비 선택성 (리간드 기반)"
+    },
+    {
+      "column": "cnn_affinity_triple",
+      "weight": 1.0,
+      "label": "GNINA CNN 결합력 (6LUD)"
+    },
+    {
+      "column": "cnn_score_triple",
+      "weight": 0.4,
+      "label": "GNINA 자세 신뢰도"
+    },
+    {
+      "column": "selectivity_dock",
+      "weight": 0.6,
+      "label": "야생형 대비 선택성 (구조 기반)"
+    },
+    {
+      "column": "qed",
+      "weight": 0.3,
+      "label": "약물 유사도 QED"
+    }
+  ],
+  "max_sim_to_known": 0.8,
+  "n_docked": 986,
+  "n_pool": 986,
+  "n_final": 10,
+  "n_scaffolds": 10,
+  "note": "모든 값은 예측이며 실험 측정값이 아니다."
+}

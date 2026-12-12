@@ -1,0 +1,41 @@
+{
+  "name": "ESOL solubility MLP",
+  "training_data": "delaney-processed.csv (ESOL, Delaney 2004)",
+  "label": "measured log solubility in mols per litre",
+  "inputs": [
+    "MW",
+    "cLogP",
+    "HBD",
+    "HBA",
+    "TPSA",
+    "RotB"
+  ],
+  "output": "pred_logS",
+  "output_units": "log10(mol/L)",
+  "interpretation": "값이 클수록 잘 녹는다. 1 단위 = 용해도 10배.",
+  "architecture": "MLPRegressor(hidden_layer_sizes=(32, 16), early_stopping=True)",
+  "preprocessing": "StandardScaler",
+  "evaluation": "Bemis-Murcko 골격 그룹 분할",
+  "metrics": {
+    "holdout": {
+      "n_train": 1025,
+      "n_test": 103,
+      "mae": 0.700405630136912,
+      "rmse": 0.9236381347672776,
+      "r2": 0.8463893731011811
+    },
+    "cv": {
+      "mae": 0.6692700674489664,
+      "rmse": 0.8829653325504485,
+      "r2": 0.8224555453792237,
+      "fold_mae_mean": 0.6765951299028448,
+      "fold_mae_std": 0.08321648595914438
+    },
+    "n_train_total": 1128,
+    "n_scaffolds": 269
+  },
+  "gate": "pred_logS >= -4.0",
+  "n_input": 1160395,
+  "n_kept": 398110,
+  "NOT_a_binding_model": "이 모델은 수용성만 예측한다. 통과 화합물이 EGFR에 결합한다는 의미가 전혀 아니다."
+}

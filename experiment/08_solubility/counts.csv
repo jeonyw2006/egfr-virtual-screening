@@ -1,0 +1,3 @@
+﻿step,stage,input,passed,excluded,exclude_reason
+1,스캐폴드 대표 입력,1160395,1160395,0,
+2,예측 logS >= -4.0,1160395,398110,762285,pred_logS_lt_-4

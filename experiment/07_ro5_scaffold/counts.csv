@@ -1,0 +1,6 @@
+﻿step,stage,input,passed,excluded,exclude_reason
+1,ChEMBL 37 입력 전체,2897819,2897819,0,
+2,RDKit 파싱 성공,2897819,2897804,15,invalid_smiles
+3,고유 구조 (정규 SMILES 중복 제거),2897804,2897639,165,duplicate_structure
+4,Lipinski Ro5 위반 ≤ 1,2897639,2501910,395729,ro5_violations_gt_1
+5,스캐폴드 그룹당 최대 3개 대표,2501910,1160395,1341515,not_top3_in_scaffold_group

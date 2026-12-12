@@ -1,0 +1,13 @@
+﻿file,caption,source
+fig01_funnel.png,ChEMBL 전체에서 최종 후보까지의 단계별 축소,counts.csv
+fig02_variant_data.png,변이별 데이터 가용성과 활성 분포,02_activity/variant_summary.csv
+fig03_model_benchmark.png,정확도와 계산 비용을 함께 고려한 모델 선정 근거,"02_activity/cv_summary.csv, 02_activity/cv_folds.csv"
+fig04_oof_scatter.png,삼중변이 모델의 out-of-fold 예측 정확도,02_activity/oof_predictions.parquet
+fig05_property_space.png,단계 3을 통과한 골격 대표의 물성 분포,07_ro5_scaffold/audit_selected.parquet
+fig06_selectivity.png,삼중변이 활성과 야생형 선택성의 동시 평가,"10_unified/scored_solubility_passed.parquet, 02_activity/reference_scores.csv"
+fig07_admet.png,ADMET 게이트의 단계별 기여와 엔드포인트 분포,"03_admet/admet_funnel.csv, 03_admet/admet_predictions.parquet"
+fig09_generative.png,REINVENT 생성 전략별 화학공간 확장 범위,"05_generative/generated.parquet, 05_generative/generation_summary.csv"
+fig12_solubility.png,예측 logS 분포와 모델 오차로 인한 경계 불확실성,"08_solubility/solubility.parquet, 08_solubility/model_card.json"
+fig13_admet_calibration.png,hERG·DILI는 EGFR 저해제 계열 전체가 높아 통상 기준으로는 참조 약물도 모두 탈락한다,"03_admet/reference_drug_admet.csv, 03_admet/gate_calibration.csv"
+fig14_dock_selectivity.png,리간드 기반 예측과 구조 기반 도킹은 서로 독립적인 근거를 준다,10_unified/docking/docking.csv
+fig10_final_structures.png,최종 선정 후보 화합물의 2D 구조와 핵심 지표,10_unified/final_candidates.csv

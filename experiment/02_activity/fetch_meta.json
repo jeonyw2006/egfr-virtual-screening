@@ -1,0 +1,10 @@
+{
+  "target_chembl_id": "CHEMBL203",
+  "n_assays": 5966,
+  "n_assays_with_variant": 2229,
+  "raw_records": 21295,
+  "clean_compound_variant_pairs": 14541,
+  "unique_compounds": 11190,
+  "elapsed_s": 143.7,
+  "fetched_utc": "2026-12-11T16:09:06Z"
+}

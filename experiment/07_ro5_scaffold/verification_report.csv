@@ -1,0 +1,12 @@
+﻿check,expected,actual,result,source
+1. audit 전체 행 수 == counts 1단계 input,2897819,2897819,PASS,counts.csv / audit.parquet
+2. 제외 수 'invalid_smiles',15,15,PASS,counts.csv / audit.parquet
+3. 제외 수 'duplicate_structure',165,165,PASS,counts.csv / audit.parquet
+4. 제외 수 'ro5_violations_gt_1',395729,395729,PASS,counts.csv / audit.parquet
+5. 제외 수 'not_top3_in_scaffold_group',1341515,1341515,PASS,counts.csv / audit.parquet
+6. audit status=selected 행 수 == counts 마지막 passed,1160395,1160395,PASS,counts.csv / audit.parquet
+7. counts.csv 내부 산술/연결 정합성,True,True,PASS,counts.csv
+8. ro5_violations 열 재계산 불일치 행 수,0,0,PASS,audit.parquet
+9. selected 행의 rank_in_group <= 3,0,0,PASS,audit.parquet
+10. selected 테이블 행 수 == counts 마지막 passed,1160395,1160395,PASS,counts.csv / selected.parquet
+11. selected ID 집합이 audit의 selected와 동일,0,0,PASS,audit.parquet / selected.parquet

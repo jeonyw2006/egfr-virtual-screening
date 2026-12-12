@@ -1,0 +1,7 @@
+﻿검사,기대값,실제값,결과,원인파일
+audit 대표 행 수 == counts 골격 대표 단계,1160395,1160395,PASS,"experiment/audit.csv, experiment/counts.csv"
+solubility 유지 행 수 == counts 용해도 단계,398110,398110,PASS,"experiment/solubility.csv, experiment/counts.csv"
+docking 성공 행 수 == counts 도킹 단계,986,986,PASS,"experiment/docking.csv, experiment/counts.csv"
+도킹 성공 ID 와 실패 ID 중복 없음,0,0,PASS,experiment/docking.csv
+counts.csv 단계별 산술 정합,True,True,PASS,experiment/counts.csv
+figures/ 에 PNG 존재,True,True,PASS,experiment/figures/

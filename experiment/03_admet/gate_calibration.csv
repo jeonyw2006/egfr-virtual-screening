@@ -1,0 +1,10 @@
+﻿endpoint,label,direction,ref_min,ref_median,ref_max,calibrated_threshold,rule,n_reference_failing_old_0_70
+hERG,hERG 억제 위험,high_is_bad,0.74,0.932,0.983,1.0,< 1.0,12.0
+DILI,간독성,high_is_bad,0.89,0.95,0.995,1.0,< 1.0,12.0
+AMES,변이원성,high_is_bad,0.231,0.534,0.725,0.775,< 0.775,1.0
+CYP3A4_Veith,CYP3A4 억제,high_is_bad,0.31,0.584,0.868,0.918,< 0.918,
+CYP2D6_Veith,CYP2D6 억제,high_is_bad,0.051,0.159,0.403,0.453,< 0.453,
+ClinTox,임상 독성,high_is_bad,0.276,0.75,0.835,0.885,< 0.885,
+Carcinogens_Lagunin,발암성,high_is_bad,0.091,0.179,0.285,0.335,< 0.335,
+HIA_Hou,장관 흡수,low_is_bad,0.977,0.988,1.0,0.927,> 0.927,
+Bioavailability_Ma,생체이용률,low_is_bad,0.722,0.855,0.93,0.672,> 0.672,

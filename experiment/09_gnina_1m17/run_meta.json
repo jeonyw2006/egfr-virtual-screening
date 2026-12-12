@@ -1,0 +1,18 @@
+{
+  "engine": "gnina (docker gnina/gnina, GPU)",
+  "receptor": "1M17 chain A (wild type)",
+  "box": "--autobox_ligand AQ4 --autobox_add 4",
+  "exhaustiveness": 16,
+  "redock_best_rmsd": 1.178,
+  "redock_pass_threshold": 2.0,
+  "redock_passed": true,
+  "n_candidates": 2,
+  "n_success": 2,
+  "n_failed": 0,
+  "score_reading": {
+    "affinity": "kcal/mol, 낮을수록 선호 (계산 점수, 실험 결합력 아님)",
+    "CNNscore": "0~1, 자세의 그럴듯함, 높을수록 선호",
+    "CNNaffinity": "CNN 추정 결합력, 높을수록 선호"
+  },
+  "limitation": "affinity 는 실험 결합력(Kd/Ki/IC50)이 아니다. 또한 1M17은 야생형 구조이므로 삼중변이 활성을 말하지 않는다."
+}

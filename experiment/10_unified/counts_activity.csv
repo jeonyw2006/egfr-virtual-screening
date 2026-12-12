@@ -1,0 +1,2 @@
+﻿step,stage,input,passed,excluded,exclude_reason
+5,EGFR 삼중변이 활성 예측 상위 선별,398110,20000,378110,rank_score_below_top20000

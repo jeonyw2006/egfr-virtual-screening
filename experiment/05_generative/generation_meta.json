@@ -1,0 +1,8 @@
+{
+  "n_scaffolds": 4,
+  "n_seeds": 4,
+  "seed_source": "ranked_library.parquet",
+  "total_generated": 477,
+  "unique_valid": 475,
+  "finished_utc": "2026-12-12T02:14:03Z"
+}

@@ -1,0 +1,100 @@
+
+--- STDERR ---
+11:13:43 <INFO> Started REINVENT 4.9.34 (C) AstraZeneca 2017, 2023 on 2026-12-12
+11:13:43 <INFO> Command line: C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\.venv-reinvent\Lib\site-packages\reinvent\Reinvent.py C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\mol2mol.toml
+11:13:43 <INFO> Reading run configuration from C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\mol2mol.toml using format toml
+11:13:43 <INFO> User MOOYAZACHI on host MOOYAHO
+11:13:43 <INFO> Python version 3.11.9
+11:13:43 <INFO> PyTorch version 2.13.0+cu126 git cf30153c4c131c8164ee7798e5022d810682e2cb
+11:13:43 <INFO> PyTorch compiled with CUDA version 12.6
+11:13:43 <INFO> RDKit version 2026.09.3
+11:13:43 <INFO> Platform Windows-10-10.0.26300-SP0
+11:13:43 <INFO> Number of PyTorch CUDA devices 1
+11:13:43 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4070 SUPER
+11:13:43 <INFO> GPU memory: 11069 MiB free, 12281 MiB total
+11:13:43 <INFO> Starting Sampling
+11:13:43 <WARN> C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\tools\priors\pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior does not contain metadata
+11:13:43 <INFO> Number of network parameters: 17,713,863
+11:13:43 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+11:13:43 <INFO> Using generator Mol2Mol
+11:13:43 <INFO> Writing sampled SMILES to CSV file C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/mol2mol.csv
+11:13:43 <WARN> randomize_smiles was set to True but the model was not trained with randomized SMILES.  Setting randomize_smiles to False.
+11:13:43 <INFO> Sampling 320 SMILES from model C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/tools/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior
+11:13:47 <INFO> Removed 58 invalid SMILES
+11:13:47 <INFO> Peak reserved GPU memory usage: 3046.000 MiB
+11:13:47 <INFO> Finished REINVENT on 2026-12-12

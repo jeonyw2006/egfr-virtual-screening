@@ -1,0 +1,2 @@
+﻿step,stage,input,passed,excluded,exclude_reason
+7,GNINA 도킹 성공 (6LUD 삼중변이 + 6JXT 야생형),1000,986,14,docking_failed

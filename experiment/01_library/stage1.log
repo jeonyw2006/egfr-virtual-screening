@@ -1,0 +1,21 @@
+[02:10:22] start: chembl_37_id_smiles.txt (213 MB), 10 workers @ below-normal priority
+[02:13:13]     200,000 read |   60,391 kept |    171s
+[02:15:51]     400,000 read |  123,535 kept |    329s
+[02:18:52]     600,000 read |  187,960 kept |    510s
+[02:21:23]   shard _shard_000.parquet written
+[02:21:42]     800,000 read |  258,494 kept |    680s
+[02:24:19]   1,000,000 read |  333,234 kept |    837s
+[02:27:25]   1,200,000 read |  463,501 kept |   1023s
+[02:28:32]   shard _shard_001.parquet written
+[02:30:32]   1,400,000 read |  553,566 kept |   1210s
+[02:33:41]   1,600,000 read |  653,811 kept |   1399s
+[02:36:21]   shard _shard_002.parquet written
+[02:36:43]   1,800,000 read |  765,319 kept |   1581s
+[02:39:37]   2,000,000 read |  861,804 kept |   1755s
+[02:42:05]   2,200,000 read |  932,831 kept |   1903s
+[02:44:22]   2,400,000 read |  992,920 kept |   2040s
+[02:44:44]   shard _shard_003.parquet written
+[02:46:28]   2,600,000 read | 1,094,133 kept |   2166s
+[02:48:29]   2,800,000 read | 1,185,554 kept |   2287s
+[02:49:21]   shard _shard_004.parquet written
+[02:49:21] merging 5 shards

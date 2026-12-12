@@ -1,0 +1,57 @@
+
+--- STDERR ---
+11:13:52 <INFO> Started REINVENT 4.9.34 (C) AstraZeneca 2017, 2023 on 2026-12-12
+11:13:52 <INFO> Command line: C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\.venv-reinvent\Lib\site-packages\reinvent\Reinvent.py C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\libinvent.toml
+11:13:52 <INFO> Reading run configuration from C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\experiment\05_generative\runs\libinvent.toml using format toml
+11:13:52 <INFO> User MOOYAZACHI on host MOOYAHO
+11:13:52 <INFO> Python version 3.11.9
+11:13:52 <INFO> PyTorch version 2.13.0+cu126 git cf30153c4c131c8164ee7798e5022d810682e2cb
+11:13:52 <INFO> PyTorch compiled with CUDA version 12.6
+11:13:52 <INFO> RDKit version 2026.09.3
+11:13:52 <INFO> Platform Windows-10-10.0.26300-SP0
+11:13:52 <INFO> Number of PyTorch CUDA devices 1
+11:13:52 <INFO> Using GPU device:0 NVIDIA GeForce RTX 4070 SUPER
+11:13:53 <INFO> GPU memory: 11069 MiB free, 12281 MiB total
+11:13:53 <INFO> Starting Sampling
+11:13:53 <ERRO> C:\Users\MOOYAZACHI\Desktop\MingMong\egfr-vs\tools\priors\libinvent.prior has invalid hash:
+{ 'comments': [],
+  'creation_date': 0,
+  'date_format': 'UNIX epoch',
+  'hash_id': '99944413c8f0b152c2bca0dca31aa6d3',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': '558e4fbd038c4b0ba67b03a025e657c4',
+  'model_id_format': 'uuid.uuid4 3.10.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': [],
+  'version': 1}
+11:13:53 <INFO> Number of network parameters: 23,686,692
+11:13:53 <INFO> Network architecture:
+Decorator(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(38, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+11:13:53 <INFO> Using generator Libinvent
+11:13:53 <INFO> Writing sampled SMILES to CSV file C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/libinvent.csv
+11:13:53 <INFO> Sampling 320 SMILES from model C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/tools/priors/libinvent.prior
+11:13:54 <INFO> Removed 204 invalid SMILES
+11:13:54 <INFO> Peak reserved GPU memory usage: 442.000 MiB
+11:13:54 <INFO> Finished REINVENT on 2026-12-12

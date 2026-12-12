@@ -1,0 +1,4 @@
+﻿source,n,n_scaffolds,novel_vs_chembl,median_sim
+denovo,97,87,97,0.1111
+libinvent,116,64,116,0.3556
+mol2mol,262,22,256,0.825

@@ -1,0 +1,2 @@
+﻿step,stage,input,passed,excluded,exclude_reason
+8,최종 후보 선정 (컨센서스 + 골격 다양성),986,10,976,not_selected_consensus_or_duplicate_scaffold

@@ -1,0 +1,15 @@
+{
+  "engine": "gnina (CNN rescoring, GPU via Docker)",
+  "receptor_target": "6LUD (L858R/T790M/C797S)",
+  "receptor_counterscreen": "6JXT (wild type)",
+  "exhaustiveness": 8,
+  "n_input": 1000,
+  "n_success": 986,
+  "n_failed": 14,
+  "score_reading": {
+    "affinity": "kcal/mol, 낮을수록 선호 (계산 점수, 실험 결합력 아님)",
+    "CNNscore": "0~1, 자세의 그럴듯함, 높을수록 선호",
+    "CNNaffinity": "CNN 추정 결합력, 높을수록 선호",
+    "selectivity_dock": "CNNaffinity(6LUD) - CNNaffinity(6JXT)"
+  }
+}

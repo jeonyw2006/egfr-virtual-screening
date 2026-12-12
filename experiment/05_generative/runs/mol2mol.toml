@@ -1,0 +1,12 @@
+run_type = "sampling"
+device = "cuda:0"
+
+[parameters]
+model_file = "C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/tools/priors/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior"
+output_file = "C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/mol2mol.csv"
+num_smiles = 80
+unique_molecules = true
+randomize_smiles = true
+smiles_file = "C:/Users/MOOYAZACHI/Desktop/MingMong/egfr-vs/experiment/05_generative/runs/seeds.smi"
+sample_strategy = "beamsearch"
+temperature = 1.0

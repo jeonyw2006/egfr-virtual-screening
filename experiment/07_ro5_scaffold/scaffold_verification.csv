@@ -1,0 +1,4 @@
+﻿chembl_id,scaffold_in_selected_csv,scaffold_recomputed,scaffold_with_stereo,stereo_differs,smiles_match,hash_in_audit,hash_recomputed,hash_match,group_size,ro5_violations,n_scaffold_atoms,n_mol_atoms
+CHEMBL1448,O=C(Nc1ccccc1)c1ccccc1,O=C(Nc1ccccc1)c1ccccc1,O=C(Nc1ccccc1)c1ccccc1,False,True,7685797436523786197,7685797436523786197,True,4816,0,15,21
+CHEMBL7457,O=C(C=Cc1ccccc1)c1ccccc1,O=C(C=Cc1ccccc1)c1ccccc1,O=C(/C=C/c1ccccc1)c1ccccc1,True,True,231549088144998814,231549088144998814,True,3341,0,16,18
+CHEMBL41,c1ccc(COc2ccccc2)cc1,c1ccc(COc2ccccc2)cc1,c1ccc(COc2ccccc2)cc1,False,True,189558843495444079,189558843495444079,True,2858,0,14,22

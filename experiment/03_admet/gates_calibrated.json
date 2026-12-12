@@ -1,0 +1,60 @@
+{
+  "margin": 0.05,
+  "reference_n": 12,
+  "gates": [
+    {
+      "label": "hERG 억제 위험",
+      "column": "hERG",
+      "direction": "high_is_bad",
+      "threshold": 1.0
+    },
+    {
+      "label": "간독성",
+      "column": "DILI",
+      "direction": "high_is_bad",
+      "threshold": 1.0
+    },
+    {
+      "label": "변이원성",
+      "column": "AMES",
+      "direction": "high_is_bad",
+      "threshold": 0.775
+    },
+    {
+      "label": "CYP3A4 억제",
+      "column": "CYP3A4_Veith",
+      "direction": "high_is_bad",
+      "threshold": 0.918
+    },
+    {
+      "label": "CYP2D6 억제",
+      "column": "CYP2D6_Veith",
+      "direction": "high_is_bad",
+      "threshold": 0.453
+    },
+    {
+      "label": "임상 독성",
+      "column": "ClinTox",
+      "direction": "high_is_bad",
+      "threshold": 0.885
+    },
+    {
+      "label": "발암성",
+      "column": "Carcinogens_Lagunin",
+      "direction": "high_is_bad",
+      "threshold": 0.335
+    },
+    {
+      "label": "장관 흡수",
+      "column": "HIA_Hou",
+      "direction": "low_is_bad",
+      "threshold": 0.927
+    },
+    {
+      "label": "생체이용률",
+      "column": "Bioavailability_Ma",
+      "direction": "low_is_bad",
+      "threshold": 0.672
+    }
+  ]
+}

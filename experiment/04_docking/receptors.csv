@@ -1,0 +1,7 @@
+﻿role,pdb_id,ligand,chain,n_protein_atoms,n_ligand_atoms,center_x,center_y,center_z,size,receptor_pdbqt,ref_ligand_pdbqt,prep_s
+primary,6LUD,YY3,A,2388,37,-49.731,-0.039,-18.22,22.0,6LUD_receptor.pdbqt,6LUD_YY3_ref.pdbqt,0.7
+cross1,9D3V,A1A5V,A,2515,27,52.139,0.106,23.401,22.0,9D3V_receptor.pdbqt,9D3V_A1A5V_ref.pdbqt,0.5
+cross2,6JRX,9JO,A,2390,44,0.161,49.726,-21.266,22.0,6JRX_receptor.pdbqt,6JRX_9JO_ref.pdbqt,0.5
+wt_counter,6JXT,YY3,A,2229,37,-15.553,53.428,7.661,22.0,6JXT_receptor.pdbqt,6JXT_YY3_ref.pdbqt,0.5
+allosteric,7JXQ,VNS,A,2389,40,18.188,-30.6,-20.633,18.0,7JXQ_receptor.pdbqt,7JXQ_VNS_ref.pdbqt,0.6
+validation,5HG8,634,A,2418,28,13.527,-4.052,-32.18,22.0,5HG8_receptor.pdbqt,5HG8_634_ref.pdbqt,0.5

@@ -1,0 +1,5 @@
+﻿단계,모델,입력,출력,판정기준,연산,근거파일
+1차 선별,RDKit 기술자 + Lipinski Ro5 규칙,SMILES,"MW, cLogP, HBD, HBA (위반 수 0~4)",위반 수 ≤ 1 유지,CPU,experiment/07_ro5_scaffold/
+2차 선별,Bemis-Murcko 골격 그룹화,SMILES,골격 SMILES,"그룹당 최대 3개 (위반 수 ↑, ID 숫자 ↑ 순)",CPU,experiment/07_ro5_scaffold/selection_rule.txt
+용해도,"MLPRegressor(32, 16) / ESOL 학습","MW, cLogP, HBD, HBA, TPSA, RotB (6개)","pred_logS (log10 mol/L, 클수록 잘 녹음)",pred_logS ≥ -4 유지,CPU,experiment/08_solubility/model_card.json
+도킹,GNINA (CNN rescoring),수용체 PDB + 리간드 3D SDF,"affinity (kcal/mol, 낮을수록 선호) / CNNscore (0~1, 높을수록 선호)","순위용 점수, 고정 임계값 없음",GPU (Docker),experiment/09_gnina_1m17/run_meta.json
